@@ -1,22 +1,15 @@
 (function (blocks, element) {
-	var el = element.createElement;
-	var registerBlockType = blocks.registerBlockType;
-
-	registerBlockType('plusmagi-post-archives/search', {
-		title: 'PlusMagi Post Archives',
-		icon: 'calendar-alt',
-		category: 'widgets',
-		description: 'A monthly selector for WordPress post archives grouped by year.',
-		keywords: ['archives', 'month', 'year', 'plusmagi-post-archives'],
-		example: {},
-		edit: function () {
-			       return el('div', { className: 'plusmagi-post-archives-editor-wrapper' },
-				       el('strong', {}, 'PlusMagi Post Archives'),
-				       el('p', {}, 'Monthly archive selector grouped by year.')
-			);
-		},
-		save: function () {
-			return null; // Return null to render via PHP
-		},
-	});
+    var el = element.createElement;
+    blocks.registerBlockType('plusmagi/post-archives', {
+        title: 'PlusMagi Post Archives',
+        icon: 'calendar-alt',
+        category: 'widgets',
+        edit: function () {
+            return el('div', { style: { padding: '20px', border: '2px dashed #ccc', background: '#f9f9f9', textAlign: 'center' } }, [
+                el('strong', {}, '📅 PlusMagi Post Archives'),
+                el('p', { style: { margin: '5px 0 0', color: '#666', fontSize: '12px' } }, 'Dropdown archives appear here.')
+            ]);
+        },
+        save: function () { return null; }
+    });
 })(window.wp.blocks, window.wp.element);

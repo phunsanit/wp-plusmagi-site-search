@@ -1,0 +1,13 @@
+{
+	"chat.tools.terminal.autoApprove": {
+		"./sync-to-svn.sh": true,
+		"git add": true,
+		"git commit": true,
+		"git push": true,
+		"svn": true,
+		"cp": true,
+		"git check-ignore": true,
+		"true": true,
+		"npx playwright": true
+	}
+}

@@ -1,0 +1,15 @@
+{
+  "landingPage": "/wp-admin/post-new.php",
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginZipFile": {
+        "resource": "wordpress.org/plugins",
+        "slug": "plusmagi-post-archives"
+      },
+      "options": {
+        "activate": true
+      }
+    }
+  ]
+}

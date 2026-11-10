@@ -68,9 +68,6 @@
     <footer><a class="brand" href="#top"><img :src="icon128Url" alt="" />PlusMagi <b>Post Archives</b></a><p>Open-source WordPress post archives, built by PlusMagi.</p><a href="https://wordpress.org/plugins/plusmagi-post-archives" target="_blank" rel="noopener">WordPress.org ↗</a></footer>
   </div>
 </template>
-
-<script setup lang="ts">
-import { computed, ref } from 'vue'
 import bannerUrl from '../../../SVN/assets/banner-1544x500.png'
 import icon128Url from '../../../SVN/assets/icon-128x128.png'
 import icon256Url from '../../../SVN/assets/icon-256x256.png'
