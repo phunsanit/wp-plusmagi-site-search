@@ -21,3 +21,4 @@ Build the production zip:
 ```bash
 ./build.sh
 ```
+# wp-plusmagi-post-archives
